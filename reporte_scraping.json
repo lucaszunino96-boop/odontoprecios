@@ -1,5 +1,5 @@
 {
-  "fecha": "2026-12-04 18:53:28",
+  "fecha": "2026-12-05 18:43:17",
   "tiendas": [
     {
       "slug": "dentaltronador",
@@ -7,13 +7,13 @@
       "tipo": "tiendanube",
       "metodo": "sitemap_xml",
       "metodo_estimacion": "sitemap_count",
-      "productos": 1755,
-      "estimados": 1828,
-      "cobertura_pct": 96.0,
-      "reutilizados_cache": 40,
-      "errores": 73,
+      "productos": 1764,
+      "estimados": 1831,
+      "cobertura_pct": 96.3,
+      "reutilizados_cache": 1317,
+      "errores": 67,
       "warnings": [],
-      "duracion_s": 279.2,
+      "duracion_s": 136.2,
       "estado": "ok"
     },
     {
@@ -22,13 +22,13 @@
       "tipo": "tiendanube",
       "metodo": "sitemap_xml",
       "metodo_estimacion": "sitemap_count",
-      "productos": 3620,
-      "estimados": 3652,
-      "cobertura_pct": 99.1,
-      "reutilizados_cache": 2939,
-      "errores": 32,
+      "productos": 3621,
+      "estimados": 3651,
+      "cobertura_pct": 99.2,
+      "reutilizados_cache": 3013,
+      "errores": 30,
       "warnings": [],
-      "duracion_s": 184.7,
+      "duracion_s": 199.2,
       "estado": "ok"
     },
     {
@@ -37,13 +37,13 @@
       "tipo": "tiendanube",
       "metodo": "sitemap_xml",
       "metodo_estimacion": "sitemap_count",
-      "productos": 1185,
-      "estimados": 1212,
+      "productos": 1179,
+      "estimados": 1205,
       "cobertura_pct": 97.8,
-      "reutilizados_cache": 837,
-      "errores": 27,
+      "reutilizados_cache": 955,
+      "errores": 26,
       "warnings": [],
-      "duracion_s": 98.5,
+      "duracion_s": 84.7,
       "estado": "ok"
     },
     {
@@ -55,12 +55,12 @@
       "productos": 247,
       "estimados": 634,
       "cobertura_pct": 39.0,
-      "reutilizados_cache": 218,
+      "reutilizados_cache": 204,
       "errores": 387,
       "warnings": [
         "⚠ COBERTURA_BAJA: 247 scrapeados / ~634 estimados (39.0%)"
       ],
-      "duracion_s": 90.2,
+      "duracion_s": 127.0,
       "estado": "cobertura_baja"
     },
     {
@@ -69,13 +69,13 @@
       "tipo": "tiendanube",
       "metodo": "sitemap_xml",
       "metodo_estimacion": "sitemap_count",
-      "productos": 1172,
+      "productos": 1171,
       "estimados": 1202,
-      "cobertura_pct": 97.5,
-      "reutilizados_cache": 920,
-      "errores": 30,
+      "cobertura_pct": 97.4,
+      "reutilizados_cache": 986,
+      "errores": 31,
       "warnings": [],
-      "duracion_s": 41.8,
+      "duracion_s": 44.2,
       "estado": "ok"
     },
     {
@@ -84,13 +84,13 @@
       "tipo": "tiendanube",
       "metodo": "sitemap_xml",
       "metodo_estimacion": "sitemap_count",
-      "productos": 548,
-      "estimados": 631,
+      "productos": 547,
+      "estimados": 630,
       "cobertura_pct": 86.8,
-      "reutilizados_cache": 436,
+      "reutilizados_cache": 454,
       "errores": 83,
       "warnings": [],
-      "duracion_s": 34.8,
+      "duracion_s": 42.5,
       "estado": "ok"
     },
     {
@@ -102,10 +102,10 @@
       "productos": 568,
       "estimados": 569,
       "cobertura_pct": 99.8,
-      "reutilizados_cache": 487,
+      "reutilizados_cache": 469,
       "errores": 1,
       "warnings": [],
-      "duracion_s": 20.5,
+      "duracion_s": 18.8,
       "estado": "ok"
     },
     {
@@ -114,13 +114,13 @@
       "tipo": "tiendanube",
       "metodo": "sitemap_xml",
       "metodo_estimacion": "sitemap_count",
-      "productos": 3331,
+      "productos": 3330,
       "estimados": 3509,
       "cobertura_pct": 94.9,
-      "reutilizados_cache": 2806,
-      "errores": 178,
+      "reutilizados_cache": 2724,
+      "errores": 179,
       "warnings": [],
-      "duracion_s": 178.8,
+      "duracion_s": 287.4,
       "estado": "ok"
     },
     {
@@ -132,10 +132,10 @@
       "productos": 341,
       "estimados": 416,
       "cobertura_pct": 82.0,
-      "reutilizados_cache": 288,
+      "reutilizados_cache": 303,
       "errores": 75,
       "warnings": [],
-      "duracion_s": 30.0,
+      "duracion_s": 33.2,
       "estado": "ok"
     },
     {
@@ -152,7 +152,7 @@
       "warnings": [
         "⚠ 0 productos — verificar manualmente"
       ],
-      "duracion_s": 0.4,
+      "duracion_s": 0.3,
       "estado": "sin_productos"
     },
     {
@@ -164,10 +164,10 @@
       "productos": 93,
       "estimados": 93,
       "cobertura_pct": 100.0,
-      "reutilizados_cache": 82,
+      "reutilizados_cache": 77,
       "errores": 0,
       "warnings": [],
-      "duracion_s": 2.9,
+      "duracion_s": 5.4,
       "estado": "ok"
     },
     {
@@ -176,13 +176,13 @@
       "tipo": "woocommerce",
       "metodo": "sitemap_xml",
       "metodo_estimacion": "sitemap_count",
-      "productos": 737,
-      "estimados": 766,
+      "productos": 735,
+      "estimados": 764,
       "cobertura_pct": 96.2,
-      "reutilizados_cache": 370,
+      "reutilizados_cache": 419,
       "errores": 29,
       "warnings": [],
-      "duracion_s": 78.5,
+      "duracion_s": 77.6,
       "estado": "ok"
     },
     {
@@ -191,13 +191,13 @@
       "tipo": "woocommerce",
       "metodo": "sitemap_xml",
       "metodo_estimacion": "sitemap_count",
-      "productos": 194,
+      "productos": 189,
       "estimados": 229,
-      "cobertura_pct": 84.7,
-      "reutilizados_cache": 158,
-      "errores": 35,
+      "cobertura_pct": 82.5,
+      "reutilizados_cache": 162,
+      "errores": 40,
       "warnings": [],
-      "duracion_s": 20.0,
+      "duracion_s": 17.8,
       "estado": "ok"
     },
     {
@@ -214,7 +214,7 @@
       "warnings": [
         "⚠ 0 productos — verificar manualmente"
       ],
-      "duracion_s": 23.1,
+      "duracion_s": 36.3,
       "estado": "sin_productos"
     },
     {
@@ -223,15 +223,15 @@
       "tipo": "woocommerce",
       "metodo": "sitemap_xml",
       "metodo_estimacion": "sitemap_count",
-      "productos": 867,
+      "productos": 868,
       "estimados": 3474,
       "cobertura_pct": 25.0,
-      "reutilizados_cache": 4,
-      "errores": 2607,
+      "reutilizados_cache": 9,
+      "errores": 2606,
       "warnings": [
-        "⚠ COBERTURA_BAJA: 867 scrapeados / ~3474 estimados (25.0%)"
+        "⚠ COBERTURA_BAJA: 868 scrapeados / ~3474 estimados (25.0%)"
       ],
-      "duracion_s": 963.7,
+      "duracion_s": 967.0,
       "estado": "cobertura_baja"
     },
     {
@@ -243,10 +243,10 @@
       "productos": 258,
       "estimados": 333,
       "cobertura_pct": 77.5,
-      "reutilizados_cache": 214,
+      "reutilizados_cache": 223,
       "errores": 75,
       "warnings": [],
-      "duracion_s": 88.7,
+      "duracion_s": 74.9,
       "estado": "ok"
     },
     {
@@ -258,10 +258,10 @@
       "productos": 448,
       "estimados": 461,
       "cobertura_pct": 97.2,
-      "reutilizados_cache": 362,
+      "reutilizados_cache": 369,
       "errores": 13,
       "warnings": [],
-      "duracion_s": 25.0,
+      "duracion_s": 19.7,
       "estado": "ok"
     },
     {
@@ -278,7 +278,7 @@
       "warnings": [
         "⚠ 0 productos — verificar manualmente"
       ],
-      "duracion_s": 25.9,
+      "duracion_s": 34.8,
       "estado": "sin_productos"
     },
     {
@@ -287,13 +287,13 @@
       "tipo": "woocommerce",
       "metodo": "sitemap_xml",
       "metodo_estimacion": "sitemap_count",
-      "productos": 436,
+      "productos": 435,
       "estimados": 548,
-      "cobertura_pct": 79.6,
+      "cobertura_pct": 79.4,
       "reutilizados_cache": 22,
-      "errores": 112,
+      "errores": 113,
       "warnings": [],
-      "duracion_s": 713.5,
+      "duracion_s": 563.7,
       "estado": "ok"
     },
     {
@@ -302,15 +302,15 @@
       "tipo": "prestashop",
       "metodo": "html_categorias",
       "metodo_estimacion": "prestashop_count",
-      "productos": 129,
+      "productos": 128,
       "estimados": 376,
-      "cobertura_pct": 34.3,
+      "cobertura_pct": 34.0,
       "reutilizados_cache": 0,
       "errores": 0,
       "warnings": [
-        "⚠ COBERTURA_BAJA: 129 scrapeados / ~376 estimados (34.3%)"
+        "⚠ COBERTURA_BAJA: 128 scrapeados / ~376 estimados (34.0%)"
       ],
-      "duracion_s": 220.1,
+      "duracion_s": 1234.1,
       "estado": "cobertura_baja"
     },
     {
@@ -322,10 +322,10 @@
       "productos": 340,
       "estimados": 371,
       "cobertura_pct": 91.6,
-      "reutilizados_cache": 297,
+      "reutilizados_cache": 289,
       "errores": 31,
       "warnings": [],
-      "duracion_s": 54.6,
+      "duracion_s": 57.0,
       "estado": "ok"
     },
     {
@@ -340,7 +340,7 @@
       "reutilizados_cache": 0,
       "errores": 0,
       "warnings": [],
-      "duracion_s": 227.6,
+      "duracion_s": 248.8,
       "estado": "ok"
     },
     {
@@ -349,15 +349,15 @@
       "tipo": "dentalab",
       "metodo": "html_categorias_custom",
       "metodo_estimacion": "items_x_cats_estimado",
-      "productos": 905,
+      "productos": 908,
       "estimados": 4508,
       "cobertura_pct": 20.1,
       "reutilizados_cache": 0,
       "errores": 0,
       "warnings": [
-        "⚠ COBERTURA_BAJA: 905 scrapeados / ~4508 estimados (20.1%)"
+        "⚠ COBERTURA_BAJA: 908 scrapeados / ~4508 estimados (20.1%)"
       ],
-      "duracion_s": 1016.6,
+      "duracion_s": 830.3,
       "estado": "cobertura_baja"
     },
     {
@@ -374,7 +374,7 @@
       "warnings": [
         "⚠ 0 productos — verificar manualmente"
       ],
-      "duracion_s": 369.8,
+      "duracion_s": 374.7,
       "estado": "sin_productos"
     },
     {
@@ -383,21 +383,21 @@
       "tipo": "cedent",
       "metodo": "html_categorias_odoo",
       "metodo_estimacion": "items_x_cats_estimado",
-      "productos": 2101,
+      "productos": 1863,
       "estimados": 11050,
-      "cobertura_pct": 19.0,
+      "cobertura_pct": 16.9,
       "reutilizados_cache": 0,
       "errores": 0,
       "warnings": [
-        "⚠ COBERTURA_BAJA: 2101 scrapeados / ~11050 estimados (19.0%)"
+        "⚠ COBERTURA_BAJA: 1863 scrapeados / ~11050 estimados (16.9%)"
       ],
-      "duracion_s": 612.9,
+      "duracion_s": 529.5,
       "estado": "cobertura_baja"
     }
   ],
-  "total_productos": 19429,
+  "total_productos": 19187,
   "total_errores": 4,
-  "duracion_total_s": 5401.9,
+  "duracion_total_s": 6044.9,
   "tiendas_cobertura_baja": [
     "Olympic Dental",
     "Dental Medrano",
