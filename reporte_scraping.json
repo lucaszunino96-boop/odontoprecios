@@ -1,5 +1,5 @@
 {
-  "fecha": "2026-12-23 17:09:22",
+  "fecha": "2026-12-24 17:08:53",
   "tiendas": [
     {
       "slug": "dentaltronador",
@@ -7,13 +7,13 @@
       "tipo": "tiendanube",
       "metodo": "sitemap_xml",
       "metodo_estimacion": "sitemap_count",
-      "productos": 1908,
-      "estimados": 1966,
-      "cobertura_pct": 97.0,
-      "reutilizados_cache": 1602,
-      "errores": 58,
+      "productos": 1911,
+      "estimados": 1968,
+      "cobertura_pct": 97.1,
+      "reutilizados_cache": 1607,
+      "errores": 57,
       "warnings": [],
-      "duracion_s": 50.5,
+      "duracion_s": 84.4,
       "estado": "ok"
     },
     {
@@ -22,13 +22,13 @@
       "tipo": "tiendanube",
       "metodo": "sitemap_xml",
       "metodo_estimacion": "sitemap_count",
-      "productos": 3626,
+      "productos": 3624,
       "estimados": 3656,
-      "cobertura_pct": 99.2,
-      "reutilizados_cache": 3015,
-      "errores": 30,
+      "cobertura_pct": 99.1,
+      "reutilizados_cache": 3046,
+      "errores": 32,
       "warnings": [],
-      "duracion_s": 142.0,
+      "duracion_s": 207.9,
       "estado": "ok"
     },
     {
@@ -37,13 +37,13 @@
       "tipo": "tiendanube",
       "metodo": "sitemap_xml",
       "metodo_estimacion": "sitemap_count",
-      "productos": 1182,
-      "estimados": 1208,
-      "cobertura_pct": 97.8,
-      "reutilizados_cache": 894,
+      "productos": 1186,
+      "estimados": 1212,
+      "cobertura_pct": 97.9,
+      "reutilizados_cache": 929,
       "errores": 26,
       "warnings": [],
-      "duracion_s": 76.1,
+      "duracion_s": 110.3,
       "estado": "ok"
     },
     {
@@ -53,14 +53,14 @@
       "metodo": "sitemap_xml",
       "metodo_estimacion": "sitemap_count",
       "productos": 255,
-      "estimados": 636,
-      "cobertura_pct": 40.1,
-      "reutilizados_cache": 213,
-      "errores": 381,
+      "estimados": 635,
+      "cobertura_pct": 40.2,
+      "reutilizados_cache": 218,
+      "errores": 380,
       "warnings": [
-        "⚠ COBERTURA_BAJA: 255 scrapeados / ~636 estimados (40.1%)"
+        "⚠ COBERTURA_BAJA: 255 scrapeados / ~635 estimados (40.2%)"
       ],
-      "duracion_s": 74.4,
+      "duracion_s": 121.8,
       "estado": "cobertura_baja"
     },
     {
@@ -69,13 +69,13 @@
       "tipo": "tiendanube",
       "metodo": "sitemap_xml",
       "metodo_estimacion": "sitemap_count",
-      "productos": 817,
+      "productos": 816,
       "estimados": 837,
-      "cobertura_pct": 97.6,
-      "reutilizados_cache": 674,
-      "errores": 20,
+      "cobertura_pct": 97.5,
+      "reutilizados_cache": 682,
+      "errores": 21,
       "warnings": [],
-      "duracion_s": 27.1,
+      "duracion_s": 30.4,
       "estado": "ok"
     },
     {
@@ -84,13 +84,13 @@
       "tipo": "tiendanube",
       "metodo": "sitemap_xml",
       "metodo_estimacion": "sitemap_count",
-      "productos": 548,
-      "estimados": 616,
-      "cobertura_pct": 89.0,
-      "reutilizados_cache": 432,
+      "productos": 547,
+      "estimados": 615,
+      "cobertura_pct": 88.9,
+      "reutilizados_cache": 459,
       "errores": 68,
       "warnings": [],
-      "duracion_s": 28.0,
+      "duracion_s": 43.4,
       "estado": "ok"
     },
     {
@@ -102,10 +102,10 @@
       "productos": 572,
       "estimados": 573,
       "cobertura_pct": 99.8,
-      "reutilizados_cache": 476,
+      "reutilizados_cache": 491,
       "errores": 1,
       "warnings": [],
-      "duracion_s": 15.7,
+      "duracion_s": 21.3,
       "estado": "ok"
     },
     {
@@ -114,13 +114,13 @@
       "tipo": "tiendanube",
       "metodo": "sitemap_xml",
       "metodo_estimacion": "sitemap_count",
-      "productos": 3343,
-      "estimados": 3518,
-      "cobertura_pct": 95.0,
-      "reutilizados_cache": 2828,
-      "errores": 175,
+      "productos": 3346,
+      "estimados": 3519,
+      "cobertura_pct": 95.1,
+      "reutilizados_cache": 2820,
+      "errores": 173,
       "warnings": [],
-      "duracion_s": 140.8,
+      "duracion_s": 265.4,
       "estado": "ok"
     },
     {
@@ -132,10 +132,10 @@
       "productos": 341,
       "estimados": 416,
       "cobertura_pct": 82.0,
-      "reutilizados_cache": 299,
+      "reutilizados_cache": 295,
       "errores": 75,
       "warnings": [],
-      "duracion_s": 23.0,
+      "duracion_s": 42.5,
       "estado": "ok"
     },
     {
@@ -152,7 +152,7 @@
       "warnings": [
         "⚠ 0 productos — verificar manualmente"
       ],
-      "duracion_s": 0.5,
+      "duracion_s": 1.5,
       "estado": "sin_productos"
     },
     {
@@ -164,10 +164,10 @@
       "productos": 93,
       "estimados": 93,
       "cobertura_pct": 100.0,
-      "reutilizados_cache": 81,
+      "reutilizados_cache": 72,
       "errores": 0,
       "warnings": [],
-      "duracion_s": 3.1,
+      "duracion_s": 5.6,
       "estado": "ok"
     },
     {
@@ -176,13 +176,13 @@
       "tipo": "woocommerce",
       "metodo": "sitemap_xml",
       "metodo_estimacion": "sitemap_count",
-      "productos": 729,
-      "estimados": 760,
+      "productos": 728,
+      "estimados": 759,
       "cobertura_pct": 95.9,
-      "reutilizados_cache": 159,
+      "reutilizados_cache": 415,
       "errores": 31,
       "warnings": [],
-      "duracion_s": 98.8,
+      "duracion_s": 79.2,
       "estado": "ok"
     },
     {
@@ -191,16 +191,14 @@
       "tipo": "woocommerce",
       "metodo": "sitemap_xml",
       "metodo_estimacion": "sitemap_count",
-      "productos": 0,
-      "estimados": 0,
-      "cobertura_pct": 0.0,
+      "productos": 178,
+      "estimados": 232,
+      "cobertura_pct": 76.7,
       "reutilizados_cache": 0,
-      "errores": 0,
-      "warnings": [
-        "⚠ 0 productos — verificar manualmente"
-      ],
-      "duracion_s": 174.0,
-      "estado": "sin_productos"
+      "errores": 54,
+      "warnings": [],
+      "duracion_s": 48.9,
+      "estado": "ok"
     },
     {
       "slug": "dento",
@@ -216,7 +214,7 @@
       "warnings": [
         "⚠ 0 productos — verificar manualmente"
       ],
-      "duracion_s": 28.3,
+      "duracion_s": 36.6,
       "estado": "sin_productos"
     },
     {
@@ -225,16 +223,16 @@
       "tipo": "woocommerce",
       "metodo": "sitemap_xml",
       "metodo_estimacion": "sitemap_count",
-      "productos": 0,
-      "estimados": 0,
-      "cobertura_pct": 0.0,
+      "productos": 747,
+      "estimados": 3545,
+      "cobertura_pct": 21.1,
       "reutilizados_cache": 0,
-      "errores": 0,
+      "errores": 2798,
       "warnings": [
-        "⚠ 0 productos — verificar manualmente"
+        "⚠ COBERTURA_BAJA: 747 scrapeados / ~3545 estimados (21.1%)"
       ],
-      "duracion_s": 770.2,
-      "estado": "sin_productos"
+      "duracion_s": 1088.9,
+      "estado": "cobertura_baja"
     },
     {
       "slug": "dentalstorearg",
@@ -242,16 +240,14 @@
       "tipo": "woocommerce",
       "metodo": "sitemap_xml",
       "metodo_estimacion": "sitemap_count",
-      "productos": 0,
-      "estimados": 0,
-      "cobertura_pct": 0.0,
+      "productos": 257,
+      "estimados": 333,
+      "cobertura_pct": 77.2,
       "reutilizados_cache": 0,
-      "errores": 0,
-      "warnings": [
-        "⚠ 0 productos — verificar manualmente"
-      ],
-      "duracion_s": 1.4,
-      "estado": "sin_productos"
+      "errores": 76,
+      "warnings": [],
+      "duracion_s": 179.6,
+      "estado": "ok"
     },
     {
       "slug": "axdental",
@@ -259,16 +255,14 @@
       "tipo": "woocommerce",
       "metodo": "sitemap_xml",
       "metodo_estimacion": "sitemap_count",
-      "productos": 0,
-      "estimados": 0,
-      "cobertura_pct": 0.0,
+      "productos": 450,
+      "estimados": 462,
+      "cobertura_pct": 97.4,
       "reutilizados_cache": 0,
-      "errores": 0,
-      "warnings": [
-        "⚠ 0 productos — verificar manualmente"
-      ],
-      "duracion_s": 134.0,
-      "estado": "sin_productos"
+      "errores": 12,
+      "warnings": [],
+      "duracion_s": 77.8,
+      "estado": "ok"
     },
     {
       "slug": "bairesdental",
@@ -284,7 +278,7 @@
       "warnings": [
         "⚠ 0 productos — verificar manualmente"
       ],
-      "duracion_s": 94.0,
+      "duracion_s": 37.3,
       "estado": "sin_productos"
     },
     {
@@ -293,16 +287,14 @@
       "tipo": "woocommerce",
       "metodo": "sitemap_xml",
       "metodo_estimacion": "sitemap_count",
-      "productos": 0,
-      "estimados": 0,
-      "cobertura_pct": 0.0,
+      "productos": 443,
+      "estimados": 546,
+      "cobertura_pct": 81.1,
       "reutilizados_cache": 0,
-      "errores": 0,
-      "warnings": [
-        "⚠ 0 productos — verificar manualmente"
-      ],
-      "duracion_s": 1.8,
-      "estado": "sin_productos"
+      "errores": 103,
+      "warnings": [],
+      "duracion_s": 79.9,
+      "estado": "ok"
     },
     {
       "slug": "mauri",
@@ -310,15 +302,15 @@
       "tipo": "prestashop",
       "metodo": "html_categorias",
       "metodo_estimacion": "prestashop_count",
-      "productos": 125,
+      "productos": 127,
       "estimados": 360,
-      "cobertura_pct": 34.7,
+      "cobertura_pct": 35.3,
       "reutilizados_cache": 0,
       "errores": 0,
       "warnings": [
-        "⚠ COBERTURA_BAJA: 125 scrapeados / ~360 estimados (34.7%)"
+        "⚠ COBERTURA_BAJA: 127 scrapeados / ~360 estimados (35.3%)"
       ],
-      "duracion_s": 697.0,
+      "duracion_s": 602.0,
       "estado": "cobertura_baja"
     },
     {
@@ -330,10 +322,10 @@
       "productos": 340,
       "estimados": 371,
       "cobertura_pct": 91.6,
-      "reutilizados_cache": 284,
+      "reutilizados_cache": 287,
       "errores": 31,
       "warnings": [],
-      "duracion_s": 100.4,
+      "duracion_s": 87.2,
       "estado": "ok"
     },
     {
@@ -348,7 +340,7 @@
       "reutilizados_cache": 0,
       "errores": 0,
       "warnings": [],
-      "duracion_s": 442.6,
+      "duracion_s": 286.6,
       "estado": "ok"
     },
     {
@@ -365,7 +357,7 @@
       "warnings": [
         "⚠ COBERTURA_BAJA: 908 scrapeados / ~4508 estimados (20.1%)"
       ],
-      "duracion_s": 863.6,
+      "duracion_s": 829.2,
       "estado": "cobertura_baja"
     },
     {
@@ -382,7 +374,7 @@
       "warnings": [
         "⚠ 0 productos — verificar manualmente"
       ],
-      "duracion_s": 377.1,
+      "duracion_s": 376.3,
       "estado": "sin_productos"
     },
     {
@@ -391,23 +383,24 @@
       "tipo": "cedent",
       "metodo": "html_categorias_odoo",
       "metodo_estimacion": "items_x_cats_estimado",
-      "productos": 2216,
+      "productos": 2224,
       "estimados": 11000,
-      "cobertura_pct": 20.1,
+      "cobertura_pct": 20.2,
       "reutilizados_cache": 0,
       "errores": 0,
       "warnings": [
-        "⚠ COBERTURA_BAJA: 2216 scrapeados / ~11000 estimados (20.1%)"
+        "⚠ COBERTURA_BAJA: 2224 scrapeados / ~11000 estimados (20.2%)"
       ],
-      "duracion_s": 677.2,
+      "duracion_s": 634.4,
       "estado": "cobertura_baja"
     }
   ],
-  "total_productos": 17158,
-  "total_errores": 9,
-  "duracion_total_s": 5041.8,
+  "total_productos": 19248,
+  "total_errores": 4,
+  "duracion_total_s": 5378.5,
   "tiendas_cobertura_baja": [
     "Olympic Dental",
+    "Dental Medrano",
     "Odontologia Mauri",
     "Dentalab",
     "Cedent"
